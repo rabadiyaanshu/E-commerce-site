@@ -1,0 +1,158 @@
+.exc-offer {
+    background: linear-gradient(180deg, #e1ffea22, #fbfb7d 60%);
+    padding: 20px 0;
+}
+
+.Offers {
+    width: 65%;
+    height: 60vh;
+    display: flex;
+    margin: auto;
+    padding: 0px 140px;
+    margin-bottom: 150px;
+    background: linear-gradient(180deg, #e1ffea22, #949469 60%);
+    box-sizing: border-box;
+}
+
+.offers-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.offers-left h1 {
+    color: #171717;
+    font-size: 40px;
+    margin: 5px 0;
+}
+
+.offers-left p {
+    color: #171717;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.offers-left button {
+    width: 200px;
+    height: 40px;
+    border-radius: 35px;
+    background: #3e2222;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.offers-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.offers-right img {
+    height: 435px;
+    max-width: 100%;
+}
+
+/* ===== Tablet Screens (max-width: 992px) ===== */
+@media (max-width: 992px) {
+    .Offers {
+        width: 90%;
+        padding: 20px 40px;
+        height: auto;
+    }
+
+    .offers-left h1 {
+        font-size: 32px;
+    }
+
+    .offers-right img {
+        height: 350px;
+    }
+}
+
+/* ===== Mobile Screens (max-width: 768px) ===== */
+@media (max-width: 768px) {
+    .Offers {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        margin-bottom: 80px;
+    }
+
+    .offers-left {
+        align-items: center;
+    }
+
+    .offers-left h1 {
+        font-size: 28px;
+    }
+
+    .offers-left p {
+        font-size: 14px;
+    }
+
+    .offers-left button {
+        width: 160px;
+        height: 38px;
+        font-size: 14px;
+    }
+
+    .offers-right img {
+        height: 300px;
+        margin-top: 20px;
+    }
+}
+
+/* ===== Mobile L (max-width: 425px) ===== */
+@media (max-width: 425px) {
+    .offers-left h1 {
+        font-size: 24px;
+    }
+
+    .offers-left button {
+        width: 140px;
+        height: 36px;
+        font-size: 13px;
+    }
+
+    .offers-right img {
+        height: 250px;
+    }
+}
+
+/* ===== Mobile M (max-width: 375px) ===== */
+@media (max-width: 375px) {
+    .offers-left h1 {
+        font-size: 22px;
+    }
+
+    .offers-right img {
+        height: 220px;
+    }
+}
+
+/* ===== Mobile S (max-width: 320px) ===== */
+@media (max-width: 320px) {
+    .offers-left h1 {
+        font-size: 20px;
+    }
+
+    .offers-left p {
+        font-size: 12px;
+    }
+
+    .offers-left button {
+        width: 120px;
+        height: 34px;
+        font-size: 12px;
+    }
+
+    .offers-right img {
+        height: 200px;
+    }
+}
