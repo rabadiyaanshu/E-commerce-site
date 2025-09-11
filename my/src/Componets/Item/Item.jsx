@@ -19,8 +19,8 @@ function Item(props) {
           <img src={star_dull_icon} alt="star" height="20px" />
       </div>
       <div className="item-prices">
-        <div className="item-price-new">₹{props.new_price}</div>
-        <div className="item-price-old">₹{props.old_price}</div>
+        <div className="item-price-new">₹ {props.new_price}</div>
+        <div className="item-price-old">₹ {props.old_price}</div>
       </div>
     </div>
   );

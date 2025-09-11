@@ -31,12 +31,12 @@ function ProductDisplay({ product }) {
       <div className="productdisplay-left">
         <div className="productdisplay-img-list">
   {[...Array(3)].map((_, index) => (
-    <img key={index} src={`http://localhost:5298/${product.imageUrl}`} alt={product.name} />
+    <img key={index} src={`http://localhost:5298/${product.imageUrl}`} alt={product.name}/>
   ))}
 </div>
 
 <div className="productdisplay-image">
-  <img className="productdisplay-main-img" src={`http://localhost:5298/${product.imageUrl}`} alt={product.name} />
+  <img className="productdisplay-main-img" src={`http://localhost:5298/${product.imageUrl}`} alt={product.name}/>
 </div>
       </div>
 
