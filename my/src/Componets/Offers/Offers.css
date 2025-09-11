@@ -51,10 +51,11 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    margin-top: 20px;
 }
 
 .offers-right img {
-    height: 435px;
+    height: 375px;
     max-width: 100%;
 }
 
