@@ -12,10 +12,10 @@ function Item(props) {
 
       <h3 className="item-title">{props.name}</h3>
       <div className="rating">
-          <FaStar className='star' style={{ color: "#f5c518"}}/>
-          <FaStar className='star' style={{ color: "#f5c518"}}/>
-          <FaStar className='star' style={{ color: "#f5c518"}}/>
-          <FaStar className='star' style={{ color: "#f5c518"}}/>
+          <FaStar className='star' style={{ color: "#48e645ff"}}/>
+          <FaStar className='star' style={{ color: "#48e645ff"}}/>
+          <FaStar className='star' style={{ color: "#48e645ff"}}/>
+          <FaStar className='star' style={{ color: "#48e645ff"}}/>
           <img src={star_dull_icon} alt="star" height="20px" />
       </div>
       <div className="item-prices">

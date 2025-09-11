@@ -1,5 +1,5 @@
 .item-card {
-   background: #bdbbbb;
+    background: linear-gradient(180deg, #00ff4c22, #f2f21f 60%);
    border-radius: 12px;
    padding: 15px;
    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
