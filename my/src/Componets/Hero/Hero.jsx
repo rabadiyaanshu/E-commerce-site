@@ -23,7 +23,7 @@ function Hero() {
         </div>
        
        <div className="hero-right">
-            <img src={men} alt="" height="700px"/>
+            <img src={men} alt="" height="650px"/>
        </div>
     </div>
   )
